@@ -1,0 +1,89 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing and coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================
+# Tiny GPT Project
+# ============================
+
+# Raw and extracted datasets
+extracted/
+datasets/
+data/raw/
+data/processed/
+
+# Tokenized binary files
+*.bin
+
+# Model checkpoints
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Training outputs
+runs/
+wandb/
+tensorboard/
+lightning_logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+custom_tokenizer/
+extracted/
+backup_ipynb/
+src/
+persisted/
+training_data/
